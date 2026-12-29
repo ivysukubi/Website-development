@@ -1,1 +1,0 @@
-Mankara Apparel Product Images
