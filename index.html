@@ -1,115 +1,428 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mankara Apparel</title>
+
+    <title>Mankara Apparel | Men's Fashion</title>
 
     <style>
-        body {
+
+        * {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f8f5f2;
+            padding: 0;
+            box-sizing: border-box;
         }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f6f1;
+            color: #222;
+        }
+
+        /* HEADER */
 
         header {
-            background: #222;
+            background: #111;
             color: white;
-            padding: 20px;
             text-align: center;
+            padding: 25px;
         }
 
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            color: #c9a45c;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* NAVIGATION */
+
         nav {
-            background: #444;
-            padding: 15px;
+            background: #fff;
+            padding: 20px;
             text-align: center;
+            border-bottom: 1px solid #ddd;
         }
 
         nav a {
-            color: white;
+            color: #222;
             text-decoration: none;
             margin: 15px;
+            font-weight: bold;
         }
 
+        nav a:hover {
+            color: #b28a42;
+        }
+
+        /* HERO SECTION */
+
         .hero {
+            background: #252525;
+            color: white;
             text-align: center;
-            padding: 80px 20px;
-            background: #e8dcd2;
+            padding: 110px 20px;
         }
 
         .hero h1 {
-            font-size: 40px;
+            font-size: 45px;
+            margin-bottom: 20px;
         }
 
-        button {
-            background: #222;
-            color: white;
-            padding: 12px 25px;
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+
+        .hero button {
+            background: #c9a45c;
+            color: #111;
+            padding: 15px 35px;
             border: none;
+            font-weight: bold;
             cursor: pointer;
         }
 
+        .hero button:hover {
+            background: white;
+        }
+
+        /* PRODUCTS SECTION */
+
         .products {
             text-align: center;
-            padding: 40px;
+            padding: 70px 20px;
+        }
+
+        .products h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .products > p {
+            color: #666;
+            margin-bottom: 40px;
         }
 
         .product {
             display: inline-block;
             background: white;
-            padding: 25px;
-            margin: 10px;
-            width: 200px;
+            padding: 40px 20px;
+            margin: 12px;
+            width: 260px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            vertical-align: top;
+            transition: 0.3s;
         }
 
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .product h3 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .product p {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .product button {
+            background: #111;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background: #c9a45c;
+            color: #111;
+        }
+
+        /* ABOUT SECTION */
+
+        .about {
+            background: #eae5dc;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .contact p {
+            margin: 12px;
+        }
+
+        .contact a {
+            color: #a47b32;
+            text-decoration: none;
+        }
+
+        .contact button {
+            background: #111;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        /* FOOTER */
+
         footer {
-            background: #222;
+            background: #111;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
         }
+
+        footer p {
+            color: #ccc;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .product {
+                width: 90%;
+                max-width: 350px;
+            }
+
+        }
+
     </style>
+
 </head>
 
 <body>
 
+    <!-- HEADER -->
+
     <header>
-        <h1>Mankara Apparel</h1>
-        <p>Discover Your Style</p>
+
+        <h1>MANKARA APPAREL</h1>
+
+        <p>MADE IN KENYA. FOR THE BOLD MAN.</p>
+
     </header>
 
+
+    <!-- NAVIGATION -->
+
     <nav>
-        <a href="#">Home</a>
+
+        <a href="#home">Home</a>
+
         <a href="#products">Shop</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
     </nav>
 
-    <section class="hero">
-        <h1>Welcome to Mankara Apparel</h1>
-        <p>Explore the latest fashion trends.</p>
-        <button>Shop Now</button>
+
+    <!-- HOME SECTION -->
+
+    <section class="hero" id="home">
+
+        <h1>Style That Defines You</h1>
+
+        <p>
+            Discover timeless men's fashion
+            designed for confidence and elegance.
+        </p>
+
+        <a href="#products">
+            <button>EXPLORE COLLECTION</button>
+        </a>
+
     </section>
+
+
+    <!-- PRODUCTS SECTION -->
 
     <section class="products" id="products">
-        <h2>Our Collection</h2>
+
+        <h2>Explore Our Collection</h2>
+
+        <p>
+            Discover timeless style with Mankara Apparel.
+        </p>
+
 
         <div class="product">
-            <h3>Men's Wear</h3>
-            <p>Discover your style.</p>
-            <button>Shop Now</button>
+
+            <h3>Kaftans</h3>
+
+            <p>Elegant designs for the bold man.</p>
+
+            <button>Explore Collection</button>
+
         </div>
 
+
         <div class="product">
-            <h3>Accessories</h3>
-            <p>Complete your look.</p>
-            <button>Shop Now</button>
+
+            <h3>Ankara Shirts</h3>
+
+            <p>Express your style with African fashion.</p>
+
+            <button>Explore Collection</button>
+
         </div>
+
+
+        <div class="product">
+
+            <h3>Linen Shirts</h3>
+
+            <p>Classic comfort and sophistication.</p>
+
+            <button>Explore Collection</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <h3>Polo Shirts</h3>
+
+            <p>Smart casual wear for every occasion.</p>
+
+            <button>Explore Collection</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <h3>Men's Pants</h3>
+
+            <p>Complete your look with our collection.</p>
+
+            <button>Explore Collection</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <h3>Bespoke Clothing</h3>
+
+            <p>Custom-made fashion designed for you.</p>
+
+            <button>Order Custom</button>
+
+        </div>
+
     </section>
 
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About Mankara Apparel</h2>
+
+        <p>
+
+            Mankara Apparel is a Kenyan men's fashion brand
+            dedicated to style, quality and confidence.
+
+            From elegant kaftans to stylish shirts and
+            trousers, we bring you fashion for every occasion.
+
+            Made in Kenya. For the Bold Man.
+
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <h2>Get In Touch</h2>
+
+        <p>We would love to hear from you.</p>
+
+        <p>
+            Visit us at Luqman Mall, 1st Floor, Lavington.
+        </p>
+
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/mankara_apparel/"
+               target="_blank">
+                @mankara_apparel
+            </a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>&copy; 2026 Mankara Appareal. All Rights Reserved.</p>
+
+        <p>
+            &copy; 2026 Mankara Apparel.
+            All Rights Reserved.
+        </p>
+
     </footer>
 
 </body>
+
 </html>
