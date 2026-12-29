@@ -10,14 +10,16 @@
     <style>
 
         * {
+            margin: 0;
+            padding: 0;
             box-sizing: border-box;
         }
 
         body {
-            margin: 0;
             font-family: Arial, sans-serif;
             background: #f8f5f2;
             color: #222;
+            line-height: 1.6;
         }
 
         /* HEADER */
@@ -30,14 +32,8 @@
         }
 
         header h1 {
-            margin: 0;
             font-size: 32px;
             letter-spacing: 2px;
-        }
-
-        header p {
-            margin-bottom: 0;
-            color: #d8c3ad;
         }
 
         /* NAVIGATION */
@@ -52,11 +48,11 @@
             color: white;
             text-decoration: none;
             margin: 15px;
-            font-size: 15px;
+            font-weight: bold;
         }
 
         nav a:hover {
-            color: #d8b48c;
+            color: #d6b18a;
         }
 
         /* HERO SECTION */
@@ -67,32 +63,35 @@
             background: #e8dcd2;
         }
 
-        .hero h1 {
-            font-size: 40px;
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
         }
 
         .hero p {
             font-size: 18px;
+            margin-bottom: 25px;
         }
 
-        button {
+        .btn {
+            display: inline-block;
             background: #222;
             color: white;
             padding: 12px 25px;
-            border: none;
-            cursor: pointer;
+            text-decoration: none;
             border-radius: 5px;
+            margin-top: 10px;
         }
 
-        button:hover {
-            background: #a67c52;
+        .btn:hover {
+            background: #8b6548;
         }
 
-        /* PRODUCTS */
+        /* PRODUCTS SECTION */
 
         .products {
             text-align: center;
-            padding: 50px 20px;
+            padding: 60px 20px;
         }
 
         .products h2 {
@@ -100,21 +99,21 @@
             margin-bottom: 10px;
         }
 
-        .products > p {
-            color: #666;
-            margin-bottom: 30px;
+        .product-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 35px;
         }
 
         .product {
-            display: inline-block;
-            vertical-align: top;
             background: white;
-            padding: 20px;
-            margin: 12px;
-            width: 250px;
+            width: 280px;
+            padding: 15px;
             border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            transition: 0.3s;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
         }
 
         .product:hover {
@@ -123,55 +122,51 @@
 
         .product img {
             width: 100%;
-            height: 230px;
+            height: 280px;
             object-fit: cover;
             border-radius: 8px;
         }
 
         .product h3 {
-            font-size: 21px;
+            margin: 15px 0 8px;
         }
 
         .product p {
             color: #666;
         }
 
-        .price {
-            color: #a67c52 !important;
-            font-weight: bold;
-        }
-
         /* ABOUT SECTION */
 
         .about {
             background: #e8dcd2;
-            padding: 50px 20px;
             text-align: center;
+            padding: 60px 20px;
         }
 
         .about h2 {
             font-size: 30px;
+            margin-bottom: 15px;
         }
 
         .about p {
             max-width: 700px;
             margin: auto;
-            line-height: 1.8;
         }
 
         /* CONTACT SECTION */
 
         .contact {
-            padding: 50px 20px;
             text-align: center;
+            padding: 60px 20px;
         }
 
         .contact h2 {
-            font-size: 30px;
+            margin-bottom: 15px;
         }
 
-        .contact p {
-            line-height: 1.8;
+        .contact a {
+            color: #8b6548;
+            text-decoration: none;
         }
 
         /* FOOTER */
@@ -183,8 +178,9 @@
             padding: 25px;
         }
 
-        footer p {
-            margin: 5px;
+        footer a {
+            color: #d6b18a;
+            text-decoration: none;
         }
 
         /* MOBILE RESPONSIVENESS */
@@ -197,20 +193,17 @@
 
             nav a {
                 display: inline-block;
-                margin: 8px;
+                margin: 7px;
+                font-size: 14px;
             }
 
-            .hero {
-                padding: 60px 15px;
-            }
-
-            .hero h1 {
-                font-size: 28px;
+            .hero h2 {
+                font-size: 30px;
             }
 
             .product {
-                width: 90%;
-                max-width: 320px;
+                width: 100%;
+                max-width: 350px;
             }
 
         }
@@ -240,7 +233,7 @@
 
         <a href="#products">Shop</a>
 
-        <a href="#about">About</a>
+        <a href="#about">About Us</a>
 
         <a href="#contact">Contact</a>
 
@@ -251,15 +244,14 @@
 
     <section class="hero" id="home">
 
-        <h1>Welcome to Mankara Apparel</h1>
+        <h2>Welcome to Mankara Apparel</h2>
 
-        <p>Explore timeless fashion and discover your personal style.</p>
+        <p>
+            Made in Kenya. Designed for the Bold Man.
+            Discover timeless fashion and exceptional style.
+        </p>
 
-        <a href="#products">
-
-            <button>Shop Now</button>
-
-        </a>
+        <a href="#products" class="btn">Explore Collection</a>
 
     </section>
 
@@ -273,126 +265,159 @@
         <p>Discover timeless style with Mankara Apparel.</p>
 
 
-        <div class="product">
-
-            <img src="images/kaftans.jpg" alt="Men's Kaftans">
-
-            <h3>Kaftans</h3>
-
-            <p>Elegant designs for the bold man.</p>
-
-            <p class="price">KSh 3,500</p>
-
-            <button>Order Now</button>
-
-        </div>
+        <div class="product-container">
 
 
-        <div class="product">
+            <!-- KAFTANS -->
 
-            <img src="images/ankara.jpg" alt="Ankara Shirts">
+            <div class="product">
 
-            <h3>Ankara Shirts</h3>
+                <img src="images/kaftan.jpeg" alt="Men's Kaftan">
 
-            <p>Express your style with African fashion.</p>
+                <h3>Kaftans</h3>
 
-            <p class="price">KSh 2,500</p>
+                <p>Elegant designs for the bold man.</p>
 
-            <button>Order Now</button>
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20am%20interested%20in%20your%20Kaftans.">
+                   Order Now
+                </a>
 
-        </div>
-
-
-        <div class="product">
-
-            <img src="images/linen.jpg" alt="Linen Shirts">
-
-            <h3>Linen Shirts</h3>
-
-            <p>Classic comfort and sophistication.</p>
-
-            <p class="price">KSh 2,800</p>
-
-            <button>Order Now</button>
-
-        </div>
+            </div>
 
 
-        <div class="product">
+            <!-- ANKARA SHIRTS -->
 
-            <img src="images/polo.jpg" alt="Polo Shirts">
+            <div class="product">
 
-            <h3>Polo Shirts</h3>
+                <img src="images/ankara.jpeg" alt="Ankara Shirt">
 
-            <p>Smart casual wear for every occasion.</p>
+                <h3>Ankara Shirts</h3>
 
-            <p class="price">KSh 2,000</p>
+                <p>Express your style with African fashion.</p>
 
-            <button>Order Now</button>
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20am%20interested%20in%20your%20Ankara%20Shirts.">
+                   Order Now
+                </a>
 
-        </div>
-
-
-        <div class="product">
-
-            <img src="images/pants.jpg" alt="Men's Pants">
-
-            <h3>Men's Pants</h3>
-
-            <p>Complete your look with our collection.</p>
-
-            <p class="price">KSh 3,000</p>
-
-            <button>Order Now</button>
-
-        </div>
+            </div>
 
 
-        <div class="product">
+            <!-- LINEN SHIRTS -->
 
-            <img src="images/bespoke.jpg" alt="Bespoke Clothing">
+            <div class="product">
 
-            <h3>Bespoke Clothing</h3>
+                <img src="images/linen.jpeg" alt="Linen Shirt">
 
-            <p>Custom-made fashion designed for you.</p>
+                <h3>Linen Shirts</h3>
 
-            <p class="price">Price on request</p>
+                <p>Classic comfort and sophistication.</p>
 
-            <button>Order Custom</button>
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20am%20interested%20in%20your%20Linen%20Shirts.">
+                   Order Now
+                </a>
+
+            </div>
+
+
+            <!-- POLO SHIRTS -->
+
+            <div class="product">
+
+                <img src="images/polo.jpeg" alt="Polo Shirt">
+
+                <h3>Polo Shirts</h3>
+
+                <p>Smart casual wear for every occasion.</p>
+
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20am%20interested%20in%20your%20Polo%20Shirts.">
+                   Order Now
+                </a>
+
+            </div>
+
+
+            <!-- MEN'S PANTS -->
+
+            <div class="product">
+
+                <img src="images/pants.jpeg" alt="Men's Pants">
+
+                <h3>Men's Pants</h3>
+
+                <p>Complete your look with our collection.</p>
+
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20am%20interested%20in%20your%20Pants.">
+                   Order Now
+                </a>
+
+            </div>
+
+
+            <!-- BESPOKE CLOTHING -->
+
+            <div class="product">
+
+                <img src="images/bespoke.jpeg" alt="Bespoke Clothing">
+
+                <h3>Bespoke Clothing</h3>
+
+                <p>Custom-made fashion designed for you.</p>
+
+                <a class="btn"
+                   href="https://wa.me/2547XXXXXXXX?text=Hello%20Mankara%20Apparel%2C%20I%20would%20like%20to%20make%20a%20bespoke%20order.">
+                   Order Custom
+                </a>
+
+            </div>
+
 
         </div>
 
     </section>
 
 
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT US -->
 
     <section class="about" id="about">
 
         <h2>About Mankara Apparel</h2>
 
         <p>
-            Mankara Apparel is a Kenyan fashion brand offering
-            stylish men's clothing, including kaftans, Ankara shirts,
-            linen shirts, polo shirts and bespoke designs.
+            Mankara Apparel is a Kenyan clothing brand
+            dedicated to bringing men stylish, quality
+            and timeless fashion.
 
-            We believe in quality, confidence and timeless style.
+            From elegant kaftans to Ankara shirts,
+            linen shirts and bespoke clothing,
+            we help you express your individuality
+            through fashion.
         </p>
 
     </section>
 
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
 
     <section class="contact" id="contact">
 
-        <h2>Contact Us</h2>
+        <h2>Get In Touch</h2>
 
         <p>Have a question or want to place an order?</p>
 
-        <p>Instagram: @mankara_apparel</p>
+        <p>
+            Instagram:
+            <a href="https://www.instagram.com/mankara_apparel/"
+               target="_blank">
+               @mankara_apparel
+            </a>
+        </p>
 
-        <p>Made in Kenya 🇰🇪</p>
+        <p>We look forward to serving you!</p>
 
     </section>
 
@@ -401,9 +426,12 @@
 
     <footer>
 
-        <p>&copy; 2026 Mankara Apparel.</p>
+        <p>
+            &copy; 2026 Mankara Apparel.
+            All Rights Reserved.
+        </p>
 
-        <p>All Rights Reserved.</p>
+        <p>Made in Kenya 🇰🇪</p>
 
     </footer>
 
